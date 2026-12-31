@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antek2027.github.io/mass-tort-answering-service/sitemap.xml
